@@ -1,0 +1,3 @@
+Hello Python
+Welcome to File Handling
+Context Managers are useful
